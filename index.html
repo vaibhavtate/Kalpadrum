@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kalpadrum Super Bazar – Premium supermarket branches in Vasai East &amp; Nalasopara East, Palghar. Groceries, snacks, beverages, dairy, household essentials and more.">
+  <meta name="keywords" content="Kalpadrum Super Bazar, supermarket Vasai East, supermarket Nalasopara East, grocery store Palghar, household essentials, snacks, beverages, dairy products, packaged food">
+  <meta name="author" content="Kalpadrum Super Bazar">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Kalpadrum Super Bazar | Premium Supermarket – Vasai &amp; Nalasopara">
+  <meta property="og:description" content="Everything you need, under one roof. Visit Kalpadrum Super Bazar in Vasai East or Nalasopara East for groceries, snacks, beverages, dairy &amp; more.">
+  <meta property="og:image" content="images/store-interior.png">
+  <meta property="og:type" content="website">
+  <title>Kalpadrum Super Bazar | Premium Supermarket – Vasai &amp; Nalasopara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="loading">
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════════════ -->
+<header class="navbar" id="navbar" role="banner">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo" aria-label="Kalpadrum Super Bazar – Home">
+      <img src="images/logo.png" alt="Kalpadrum Super Bazar" class="logo-img" width="52" height="52">
+      <div class="logo-text">
+        <span class="logo-main">Kalpadrum</span>
+        <span class="logo-sub">Super Bazar</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home"    class="nav-link active">Home</a>
+
+      <a href="#about"   class="nav-link">About Us</a>
+      <a href="#contact" class="nav-link">Contact Us</a>
+      <a href="#app"     class="nav-link app-link">
+        <span class="app-badge-dot"></span>App
+        <span class="coming-soon-tag">Soon</span>
+      </a>
+    </nav>
+
+
+
+
+
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <div class="mobile-logo">
+    <img src="images/logo.png" alt="Kalpadrum" width="44" height="44">
+    <span>Kalpadrum Super Bazar</span>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#home"    class="mobile-link">Home</a>
+    <a href="#about"   class="mobile-link">About Us</a>
+    <a href="#contact" class="mobile-link">Contact Us</a>
+    <a href="#app"     class="mobile-link">App <span class="mobile-soon">Coming Soon</span></a>
+  </nav>
+
+
+
+</div>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO SECTION – Auto-sliding premium slider
+════════════════════════════════════════════════════════════ -->
+<section class="hero" id="home" aria-label="Hero banner">
+  <div class="hero-slider" id="heroSlider">
+    <!-- Slide 1 -->
+     <div class="hero-slide active" style="background-image: url('images/banner-1.jpg')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="hero-badge reveal">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Palghar's Premium Supermarket
+        </span>
+        <h1 class="hero-title reveal" data-delay="100">Your Trusted Supermarket<br><span>for Everyday Essentials</span></h1>
+        <p class="hero-desc reveal" data-delay="200">Everything your family needs — groceries, snacks, beverages, dairy &amp; household products. All under one roof in Vasai East &amp; Nalasopara East.</p>
+        <div class="hero-btns reveal" data-delay="300">
+          <a href="#categories" class="btn-primary">Explore Products <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="hero-slide" style="background-image: url('images/banner-2.jpg')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 7H4c-1.1 0-2 .9-2 2v6c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zm-9 5H9v2H7v-2H5v-2h2V8h2v2h2v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5v-3c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v3c0 .83-.67 1.5-1.5 1.5zm4-1h-1v-4h1v4z"/></svg>
+          Snacks &amp; Packaged Foods
+        </span>
+        <h1 class="hero-title">Everything You Need,<br><span>Under One Roof</span></h1>
+        <p class="hero-desc">From trusted brands to everyday essentials — browse 2000+ products across all categories.</p>
+        <div class="hero-btns">
+          <a href="#categories" class="btn-primary">Shop Now</a>
+          <a href="#about" class="btn-outline">Our Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 3 -->
+    <div class="hero-slide" style="background-image: url('images/banner-3.jpg')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 19.21c-.37.55-.82-.21-.66-.85C3.93 16.55 5.23 10.71 13 8c-5 3-7 8-8 12 5.55-4 9-8.5 12-14z"/></svg>
+          Daily Grocery Essentials
+        </span>
+        <h1 class="hero-title">Premium Shopping<br><span>Experience in Palghar</span></h1>
+        <p class="hero-desc">Quality products at competitive prices. Visit us in Vasai East (Sativali) or Nalasopara East (Galanagar).</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary">Find Our Store</a>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 4 -->
+    <div class="hero-slide" style="background-image: url('images/dairy-products.png')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          Dairy &amp; Chilled Products
+        </span>
+        <h1 class="hero-title">Trusted Quality,<br><span>Everyday Freshness</span></h1>
+        <p class="hero-desc">Premium dairy, chilled and frozen products from trusted brands — always available at Kalpadrum.</p>
+        <div class="hero-btns">
+          <a href="#categories" class="btn-primary">Shop Now</a>
+          <a href="#why-kalpadrum" class="btn-outline">Why Us <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slider Controls -->
+  <button class="slider-arrow slider-prev" id="heroPrev" aria-label="Previous slide">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button class="slider-arrow slider-next" id="heroNext" aria-label="Next slide">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+  <div class="slider-dots" id="sliderDots" aria-label="Slide indicators"></div>
+
+  <!-- Stats Bar -->
+  <div class="hero-stats-bar">
+    <div class="stat-item">
+      <span class="stat-num counter" data-target="5000">0</span><span class="stat-plus">+</span>
+      <span class="stat-lbl">Happy Families</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-item">
+      <span class="stat-num counter" data-target="2000">0</span><span class="stat-plus">+</span>
+      <span class="stat-lbl">Products</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-item">
+      <span class="stat-num counter" data-target="10">0</span><span class="stat-plus">+</span>
+      <span class="stat-lbl">Years Serving</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-item">
+      <span class="stat-num counter" data-target="50">0</span><span class="stat-plus">+</span>
+      <span class="stat-lbl">Trusted Brands</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     WHY KALPADRUM – Feature Carousel
+════════════════════════════════════════════════════════════ -->
+<section class="why-section" id="why-kalpadrum" aria-label="Why Kalpadrum">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-badge">Why Choose Us</span>
+      <h2 class="section-title">The Kalpadrum Difference</h2>
+      <p class="section-sub">A premium shopping experience built on trust, quality, and convenience</p>
+    </div>
+
+    <div class="features-carousel-wrapper">
+      <div class="features-track" id="featuresTrack">
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+          <h3>Wide Product Range</h3>
+          <p>2000+ products across groceries, snacks, beverages, dairy, household &amp; personal care categories.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Trusted Brands</h3>
+          <p>We stock only genuine products from 50+ trusted national and international brands you can rely on.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <h3>Affordable Pricing</h3>
+          <p>Competitive prices on every product, everyday. Best value for money without compromising quality.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+          <h3>One-Stop Shopping</h3>
+          <p>Everything from rice and pulses to cleaning supplies and personal care — in a single convenient visit.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <h3>Premium Customer Experience</h3>
+          <p>Friendly, knowledgeable staff ready to assist you. Your satisfaction is our top priority.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>Convenient Location</h3>
+          <p>Easily accessible branches in Vasai East (Sativali) and Nalasopara East (Galanagar), Palghar.</p>
+        </div>
+        <!-- Duplicates for infinite feel -->
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+          <h3>Wide Product Range</h3>
+          <p>2000+ products across groceries, snacks, beverages, dairy, household &amp; personal care categories.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Trusted Brands</h3>
+          <p>We stock only genuine products from 50+ trusted national and international brands you can rely on.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <h3>Affordable Pricing</h3>
+          <p>Competitive prices on every product, everyday. Best value for money without compromising quality.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CATEGORIES SECTION
+════════════════════════════════════════════════════════════ -->
+<section class="categories-section" id="categories" aria-label="Product categories">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-badge">What We Offer</span>
+      <h2 class="section-title">Shop By Category</h2>
+      <p class="section-sub">Premium quality products across all your daily shopping needs</p>
+    </div>
+
+    <div class="categories-grid">
+      <div class="cat-card reveal" data-delay="0">
+        <div class="cat-img-wrap">
+          <img src="images/rice.png" alt="Rice & Grains" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#f59e0b22,#f59e0b44)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.8"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/><path d="M8 12h8M12 8v8"/></svg>
+            </div>
+          </div>
+          <h3>Rice &amp; Grains</h3>
+          <p>Basmati, brown rice, quinoa, wheat, millets &amp; more</p>
+          <span class="cat-count">150+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="60">
+        <div class="cat-img-wrap">
+          <img src="images/instant-food.png" alt="Instant Food" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#ef444422,#ef444444)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="1.8"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+            </div>
+          </div>
+          <h3>Instant Food</h3>
+          <p>Noodles, pasta, ready-to-eat meals, soups &amp; mixes</p>
+          <span class="cat-count">200+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="120">
+        <div class="cat-img-wrap">
+          <img src="images/packaged-snacks.png" alt="Snacks" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#f9731622,#f9731644)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="1.8"><path d="M12 8c-2.5 0-5 1-6 3-1 2 0 5 2 6.5 1 .75 2.5 1.5 4 1.5s3-.75 4-1.5c2-1.5 3-4.5 2-6.5-1-2-3.5-3-6-3z"/><path d="M12 2v6M6.5 5l2 3M17.5 5l-2 3"/></svg>
+            </div>
+          </div>
+          <h3>Snacks</h3>
+          <p>Chips, biscuits, namkeen, cookies, crackers &amp; nuts</p>
+          <span class="cat-count">300+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="180">
+        <div class="cat-img-wrap">
+          <img src="images/beverages.png" alt="Beverages" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#3b82f622,#3b82f644)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.8"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z"/></svg>
+            </div>
+          </div>
+          <h3>Beverages</h3>
+          <p>Juices, soft drinks, energy drinks, teas, coffees</p>
+          <span class="cat-count">180+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="240">
+        <div class="cat-img-wrap">
+          <img src="images/dairy-products.png" alt="Dairy Products" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#8b5cf622,#8b5cf644)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+            </div>
+          </div>
+          <h3>Dairy Products</h3>
+          <p>Milk, curd, butter, paneer, cheese &amp; more</p>
+          <span class="cat-count">100+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="300">
+        <div class="cat-img-wrap">
+          <img src="images/frozen-foods.png" alt="Frozen Foods" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#06b6d422,#06b6d444)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="1.8"><path d="M20 14.66V20a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2h5.34"/><polygon points="18 2 22 6 12 16 8 16 8 12 18 2"/></svg>
+            </div>
+          </div>
+          <h3>Frozen Foods</h3>
+          <p>Frozen meals, ice creams &amp; frozen snacks</p>
+          <span class="cat-count">80+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="360">
+        <div class="cat-img-wrap">
+          <img src="images/grocery-essentials.png" alt="Household Essentials" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#10b98122,#10b98144)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+          </div>
+          <h3>Household Essentials</h3>
+          <p>Cleaning, kitchen tools, storage &amp; home care products</p>
+          <span class="cat-count">250+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="420">
+        <div class="cat-img-wrap">
+          <img src="images/personal-care.png" alt="Personal Care" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#ec489922,#ec489944)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+          </div>
+          <h3>Personal Care</h3>
+          <p>Shampoos, soaps, skincare, toothpaste &amp; more</p>
+          <span class="cat-count">200+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="480">
+        <div class="cat-img-wrap">
+          <img src="images/cleaning-supplies.png" alt="Cleaning Supplies" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#14b8a622,#14b8a644)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="1.8"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+            </div>
+          </div>
+          <h3>Cleaning Supplies</h3>
+          <p>Detergents, disinfectants, floor cleaners &amp; mops</p>
+          <span class="cat-count">120+ items</span>
+        </div>
+      </div>
+
+      <div class="cat-card reveal" data-delay="540">
+        <div class="cat-img-wrap">
+          <img src="images/bakery.png" alt="Bakery Items" loading="lazy">
+        </div>
+        <div class="cat-info">
+          <div class="cat-icon-wrap">
+            <div class="cat-icon-inner" style="background:linear-gradient(135deg,#d9770622,#d9770644)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+          </div>
+          <h3>Bakery Items</h3>
+          <p>Breads, cakes, biscuits, pastries &amp; baked goods</p>
+          <span class="cat-count">90+ items</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SPECIAL OFFERS SECTION
+════════════════════════════════════════════════════════════ -->
+<section class="offers-section" id="offers" aria-label="Special offers">
+<section class="offers-section" id="offers" aria-label="Special offers">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-badge">Store Offer</span>
+      <h2 class="section-title">Everyday Discounts</h2>
+      <p class="section-sub">Get premium products at unbeatable prices, every day</p>
+    </div>
+
+    <div class="flat-offer-container reveal">
+      <div class="flat-offer-card">
+        <div class="offer-bg-shape"></div>
+        <div class="flat-offer-content">
+          <span class="offer-tag">🎉 Store-Wide Offer</span>
+          <div class="flat-offer-value">
+            <span class="discount-range">5% to 15%</span>
+            <span class="discount-label">FLAT OFF</span>
+          </div>
+          <h3>On All Products</h3>
+          <p>Enjoy guaranteed savings of 5% to 15% on every single purchase across all categories in our store. No coupons required — discounts are applied automatically at checkout!</p>
+          <a href="https://wa.me/918261033949?text=Hi%20I%20want%20to%20know%20more%20about%20the%205%25%20to%2015%25%20discount%20on%20all%20products" class="offer-cta" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 6px; vertical-align: middle;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Inquire on WhatsApp →
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ABOUT / WHY CHOOSE KALPADRUM
+════════════════════════════════════════════════════════════ -->
+<section class="about-section" id="about" aria-label="About Kalpadrum Super Bazar">
+  <div class="container">
+    <div class="about-layout">
+      <div class="about-image-col reveal">
+        <div class="about-img-frame">
+          <img src="images/store-front.jpg" alt="Kalpadrum Super Bazar storefront" loading="lazy" width="560" height="560">
+          <div class="about-img-badge">
+            <span class="badge-num">2013</span>
+            <span class="badge-txt">Since Our Launch</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content-col reveal" data-delay="150">
+<span class="section-badge">About Us</span>
+        
+
+        <h2 class="section-title left">About <span class="gradient-text">Kalpadrum</span></h2>
+        <p class="about-intro">Welcome to Kalpadrum Super Bazar, your trusted partner for daily essentials, quality products, and unbeatable savings.</p>
+
+        <h3 class="about-subheading">Our Journey</h3>
+        <p class="about-text">Founded on 2nd February 2013, Kalpadrum Super Bazar began with a single vision: to provide families with a superior shopping experience and reliable everyday products.</p>
+        <ul class="about-timeline">
+          <li><strong>2013</strong><span>Launched our very first branch in Vasai East (Sativali).</span></li>
+          <li><strong>Growth</strong><span>Expanded to our second branch in Nalasopara East (Galanagar).</span></li>
+          <li><strong>2024+</strong><span>Grown into a modern supermarket hub, serving thousands of happy customers.</span></li>
+        </ul>
+
+        <h3 class="about-subheading">What We Offer</h3>
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+            <div><h4>Fresh &amp; Daily Groceries</h4><p>Premium grains, oils, and kitchen staples.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+            <div><h4>Branded Packed Foods</h4><p>Your favorite snacks, beverages, and packed treats.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+            <div><h4>Cosmetics &amp; Personal Care</h4><p>Top-tier beauty, hygiene, and skincare brands.</p></div>
+          </div>
+        </div>
+
+        <h3 class="about-subheading">Why Choose Us?</h3>
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+            <div><h4>Unmatched Savings</h4><p>Enjoy an incredible 5% to 15% discount on every single product.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <div><h4>Customer-First Service</h4><p>Dedicated to giving you the fastest and most helpful shopping experience.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+            <div><h4>Coming Soon – Online Shopping</h4><p>Get your favorite products delivered to your doorstep with our upcoming mobile app.</p></div>
+          </div>
+        </div>
+
+        <p class="about-tagline">"Kalpadrum Super Bazar – From Our Store to Your Door, Always for less"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     IMAGE GALLERY SLIDER
+════════════════════════════════════════════════════════════ -->
+<section class="gallery-section" id="gallery" aria-label="Store gallery">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-badge">Our Store</span>
+      <h2 class="section-title">A Glimpse Inside</h2>
+      <p class="section-sub">Take a virtual tour of our actual well-stocked shelves and premium product selection</p>
+    </div>
+
+    <div class="gallery-slider-wrap reveal" data-delay="100">
+      <div class="gallery-track" id="galleryTrack">
+        <!-- Slide 1 -->
+        <div class="gallery-slide active">
+          <img src="images/gallery-1.jpg" alt="Premium wheat flour bags and grain packages stacked neatly on supermarket shelves" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Premium Quality Flour, Atta &amp; Grains</div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-2.jpg" alt="A wide assortment of pickles, chutneys, and spice jars organized on store shelves" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Authentic Indian Pickles, Spices &amp; Chutneys</div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-3.jpg" alt="Shelves stocked with various brands of cooking oils, pure ghee, and pantry staples" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Cooking Oils &amp; Everyday Kitchen Essentials</div>
+        </div>
+        <!-- Slide 4 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-4.jpg" alt="Bottles of sweet and spicy tomato ketchups, hot sauces, and spreads" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Kissan Sweet &amp; Spicy Tomato Ketchups</div>
+        </div>
+        <!-- Slide 5 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-5.jpg" alt="Dettol hand washes, dishwashing liquids, and cleaning bars stacked on display shelves" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Dishwashing Soaps &amp; Hygiene Handwashes</div>
+        </div>
+        <!-- Slide 6 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-6.jpg" alt="Spacious supermarket aisle showing grains, flour stacks, and various grocery packets" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Spacious Aisle with Everyday Flour &amp; Staples</div>
+        </div>
+        <!-- Slide 7 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-7.jpg" alt="Condiment jars, hot sauces, tomato ketchups, and spreads neatly lined up on shelves" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Tomato Ketchups &amp; Condiments Selection</div>
+        </div>
+        <!-- Slide 8 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-8.jpg" alt="Assorted condiment bottles, tomato paste, and chili sauces on display" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Table Sauces &amp; Savory Spreads Aisle</div>
+        </div>
+        <!-- Slide 9 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-9.jpg" alt="Variety of sweet and sour tomato ketchups, chili sauces, and salad dressings" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Sweet &amp; Sour Tomato Ketchups Selection</div>
+        </div>
+        <!-- Slide 10 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-10.jpg" alt="Hershey's chocolate syrup bottles, sweet toppings, and cocoa products on store shelves" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Hershey's Chocolate &amp; Sweet Syrups</div>
+        </div>
+        <!-- Slide 11 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-11.jpg" alt="Packaged dairy products, Amul Taaza milk packets, and fresh cream cartons" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Amul Dairy Products &amp; Milk Selection</div>
+        </div>
+        <!-- Slide 12 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-12.jpg" alt="Toothbrushes, Gillette Guard razors, shaving foam, and oral hygiene products on pegboard hooks" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Oral Hygiene &amp; Shaving Essentials Section</div>
+        </div>
+        <!-- Slide 13 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-13.jpg" alt="Hanging incense stick packets, agarbatti, and traditional prayer essentials on store display" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Premium Incense Sticks &amp; Agarbatti Selection</div>
+        </div>
+        <!-- Slide 14 -->
+        <div class="gallery-slide">
+          <img src="images/gallery-14.jpg" alt="Colgate toothbrushes, oral care products, shaving kits, and personal grooming accessories on display hooks" loading="lazy" width="1200" height="600">
+          <div class="gallery-caption">Personal Care &amp; Grooming Pegboard</div>
+        </div>
+      </div>
+      <button class="gal-arrow gal-prev" id="galPrev" aria-label="Previous image">&#8249;</button>
+      <button class="gal-arrow gal-next" id="galNext" aria-label="Next image">&#8250;</button>
+      <div class="gal-dots" id="galDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     MOBILE APP SECTION
+════════════════════════════════════════════════════════════ -->
+<section class="app-section" id="app" aria-label="Mobile app coming soon">
+  <div class="container">
+    <div class="app-layout">
+      <div class="app-content reveal">
+        <span class="section-badge">Coming Soon</span>
+        <h2 class="section-title left">Kalpadrum<br><span class="gradient-text">Mobile App</span></h2>
+        <p class="app-desc">Our mobile application is currently under development. Stay tuned for a smarter and faster shopping experience — right from your phone.</p>
+
+        <div class="app-features">
+          <div class="app-feat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Browse 2000+ products</div>
+          <div class="app-feat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Exclusive app-only offers</div>
+          <div class="app-feat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Easy re-ordering</div>
+          <div class="app-feat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Track your orders</div>
+        </div>
+
+        <div class="store-badges">
+          <div class="store-badge coming">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.4c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.39-1.32 2.76-2.53 3.99zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+            <div><small>Download on the</small><strong>App Store</strong><span class="badge-soon">Coming Soon</span></div>
+          </div>
+          <div class="store-badge coming">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.4.22.85.24 1.27.03l11.9-6.88-2.59-2.59-10.58 9.44zm14.13-8.17l2.63-1.52c.74-.43.74-1.15 0-1.57l-2.64-1.53-2.78 2.78 2.79 2.84zm-13.97-8.03l10.58 9.44 2.59-2.59L5.61.54c-.43-.24-.88-.22-1.27.03-.61.35-.62 1.05-.62 1.57v5.45h-.38zM4.45.57z"/></svg>
+            <div><small>Get it on</small><strong>Google Play</strong><span class="badge-soon">Coming Soon</span></div>
+          </div>
+        </div>
+
+        <div class="qr-block">
+          <div class="qr-wrap">
+            <!-- QR code pointing to current website URL -->
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://kalpadrumsuper.com&bgcolor=ffffff&color=1a1a2e&margin=8" alt="QR Code for Kalpadrum website" width="120" height="120" loading="lazy">
+          </div>
+          <div class="qr-text">
+            <strong>Scan to Visit Website</strong>
+            <p>Scan with your phone camera</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="app-mockup-col reveal" data-delay="150">
+        <div class="phone-mockup">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-status-bar"></div>
+              <div class="phone-app-ui">
+                <div class="phone-header">
+                  <img src="images/logo.png" alt="Kalpadrum" width="32" height="32">
+                  <span>Kalpadrum</span>
+                </div>
+                <div class="phone-hero-img">
+                  <img src="images/grocery-essentials.png" alt="App preview" loading="lazy" width="280" height="120">
+                </div>
+                <div class="phone-content">
+                  <div class="phone-badge">Coming Soon ✨</div>
+                  <div class="phone-cat-row">
+                    <div class="phone-cat">Snacks</div>
+                    <div class="phone-cat">Dairy</div>
+                    <div class="phone-cat">Drinks</div>
+                  </div>
+                  <div class="phone-product-row">
+                    <div class="phone-product"><div class="pp-img"></div><div class="pp-name"></div></div>
+                    <div class="phone-product"><div class="pp-img"></div><div class="pp-name"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CONTACT SECTION
+════════════════════════════════════════════════════════════ -->
+<section class="contact-section" id="contact" aria-label="Contact us">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-badge">Get In Touch</span>
+      <h2 class="section-title">Visit Us Today</h2>
+      <p class="section-sub">We'd love to see you at our stores in Vasai East or Nalasopara East</p>
+    </div>
+
+    <div class="contact-layout">
+      <div class="contact-cards-col">
+        <!-- Branch Selector Tabs -->
+        <div class="branch-selector reveal" data-delay="0">
+          <button class="branch-tab active" data-branch="vasai">Vasai East (Sativali)</button>
+          <button class="branch-tab" data-branch="nalasopara">Nalasopara East (Galanagar)</button>
+        </div>
+
+        <!-- Vasai East Branch Info Card -->
+        <div class="contact-info-card branch-info-card reveal" id="info-vasai" data-delay="0">
+          <div class="cic-icon" style="background:linear-gradient(135deg,#16a34a,#22c55e)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="cic-body">
+            <h4>Vasai East Branch (Sativali)</h4>
+            <p>Kalpadrum Super Bazar<br>S.No. 113, Sativali Road,<br>Opposite Highway Junction, Vasai East,<br>Palghar, Maharashtra - 401208</p>
+            <a href="https://www.google.com/maps/place/19%C2%B024'23.4%22N+72%C2%B052'22.6%22E/@19.406501,72.8729527,17z/data=!3m1!4b1!4m4!3m3!8m2!3d19.406501!4d72.8729527?hl=en&amp;entry=ttu&amp;g_ep=EgoyMDI2MDYwOS4wIKXMDSoASAFQAw%3D%3D" class="cic-btn" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              View on Google Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Nalasopara East Branch Info Card (Hidden by default) -->
+        <div class="contact-info-card branch-info-card reveal" id="info-nalasopara" data-delay="0" style="display:none">
+          <div class="cic-icon" style="background:linear-gradient(135deg,#16a34a,#22c55e)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="cic-body">
+            <h4>Nalasopara East Branch (Galanagar)</h4>
+            <p>Kalpadrum Super Bazar<br>Galanagar, Achole Road,<br>Near Railway Station, Nalasopara East,<br>Palghar, Maharashtra - 401209</p>
+            <a href="https://www.google.com/maps/place/19%C2%B024'59.2%22N+72%C2%B049'38.8%22E/@19.4164393,72.8248788,17z/data=!3m1!4b1!4m4!3m3!8m2!3d19.4164393!4d72.8274537?hl=en&amp;entry=ttu&amp;g_ep=EgoyMDI2MDYwOS4wIKXMDSoASAFQAw%3D%3D" class="cic-btn" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              View on Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-info-card reveal" data-delay="100">
+          <div class="cic-icon" style="background:linear-gradient(135deg,#25d366,#128c7e)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div class="cic-body">
+            <h4>WhatsApp / Phone</h4>
+            <p><a href="https://wa.me/918261033949" target="_blank" rel="noopener noreferrer">+91 8261033949</a></p>
+            <a href="https://wa.me/918261033949?text=Hi%20I%20want%20to%20shop%20at%20Kalpadrum" class="cic-btn" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="contact-info-card reveal" data-delay="200">
+          <div class="cic-icon" style="background:linear-gradient(135deg,#f59e0b,#d97706)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="cic-body">
+            <h4>Store Hours</h4>
+            <p>Monday – Saturday: 8:00 AM – 10:00 PM<br>Sunday: 9:00 AM – 9:00 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-info-card reveal" data-delay="300">
+          <div class="cic-icon" style="background:linear-gradient(135deg,#3b82f6,#1d4ed8)">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="cic-body">
+            <h4>Email</h4>
+            <p><a href="mailto:info@kalpadrum.com">info@kalpadrum.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-map-col reveal" data-delay="100">
+        <div class="map-container">
+          <iframe
+            id="branchMap"
+            src="https://maps.google.com/maps?q=19.406501,72.8729527&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Kalpadrum Super Bazar location on Google Maps">
+          </iframe>
+          <div class="map-overlay-card">
+            <div class="map-pin-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Kalpadrum Super Bazar</strong>
+              <small id="branchMapLabel">Vasai East, Palghar - 401208</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand -->
+        <div class="footer-col brand-col">
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="Kalpadrum Super Bazar" width="52" height="52">
+            <div>
+              <span class="fl-main">Kalpadrum</span>
+              <span class="fl-sub">Super Bazar</span>
+            </div>
+          </div>
+          <p class="footer-about">Your trusted premium supermarket in Vasai &amp; Nalasopara. Serving the community with quality products, competitive prices and an excellent shopping experience.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/918261033949" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h5 class="footer-heading">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#why-kalpadrum">Why Kalpadrum</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#app">Mobile App</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Contact Info -->
+        <div class="footer-col">
+          <h5 class="footer-heading">Contact Info</h5>
+          <ul class="footer-contact-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <a href="https://www.google.com/maps/place/19%C2%B024'23.4%22N+72%C2%B052'22.6%22E/@19.406501,72.8729527,17z/data=!3m1!4b1!4m4!3m3!8m2!3d19.406501!4d72.8729527?hl=en&amp;entry=ttu&amp;g_ep=EgoyMDI2MDYwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Vasai East Branch</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <a href="https://www.google.com/maps/place/19%C2%B024'59.2%22N+72%C2%B049'38.8%22E/@19.4164393,72.8248788,17z/data=!3m1!4b1!4m4!3m3!8m2!3d19.4164393!4d72.8274537?hl=en&amp;entry=ttu&amp;g_ep=EgoyMDI2MDYwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Nalasopara East Branch</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <a href="https://wa.me/918261033949" target="_blank" rel="noopener noreferrer">+91 8261033949</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@kalpadrum.com">info@kalpadrum.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Legal -->
+        <div class="footer-col">
+          <h5 class="footer-heading">Legal</h5>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 Kalpadrum Super Bazar. All rights reserved. Vasai &amp; Nalasopara, Palghar.</p>
+      <p>Designed with <span style="color:#ef4444">♥</span> for the people of Vasai &amp; Nalasopara</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FLOATING WIDGETS
+════════════════════════════════════════════════════════════ -->
+
+
+<!-- Scroll to Top -->
+<button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
